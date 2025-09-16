@@ -230,6 +230,8 @@
 // let sortedArr = arr.sort((a,b) => a-b).slice(0,2).reduce((tot,curr) => tot + curr,0)
 // console.log(sortedArr)
 
+console.log("shecvla")
+
 
 
 
